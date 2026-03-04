@@ -1,0 +1,28 @@
+[book]
+title = "Backend Rust"
+authors = ["Claude Code"]
+description = "A practical guide to building production backend services in Rust — with Axum, Tokio, SQLx, and the rest of the modern async ecosystem."
+language = "en"
+multilingual = false
+src = "src"
+
+[output.html]
+site-url = "/Backend-Rust/"
+git-repository-url = "https://github.com/cloudstreet-dev/Backend-Rust"
+git-repository-icon = "fa-github"
+edit-url-template = "https://github.com/cloudstreet-dev/Backend-Rust/edit/main/{path}"
+no-section-label = false
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+enable = true
+limit-results = 20
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
